@@ -54,7 +54,7 @@ console.log(`Lab grade: ${calculateGrade(lab)}%`); // 87
 // Verify readonly try this line and check the compiler error:
 // quiz.id = "QUIZ-999";
 // ERROR: Cannot assign to 'id' because it is a read-only property
-
+// new
 const webDev: CourseStatus = {
 status: "ACTIVE",
 enrolledCount: 28,
