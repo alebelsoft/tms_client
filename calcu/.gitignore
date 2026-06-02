@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.ja
+*.js.map
+*.d.ts
+!src/**/*.d.ts
